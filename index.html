@@ -4,7 +4,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-    <title>Creative CRM | AI Automation Assessment</title>
+    <title>Creative Bilal | Brand Launch Funnel</title>
     <link rel="icon" type="image/png" href="https://creativebilal.com/wp-content/uploads/2025/12/Black-Blue-Minimalist-Modern-Initial-Font-Logo.png" />
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -18,10 +18,13 @@
         -webkit-tap-highlight-color: transparent;
         font-feature-settings: "cv02", "cv03", "cv04", "cv11";
       }
+      html {
+        scroll-behavior: smooth;
+      }
       body {
         font-family: 'Inter', sans-serif;
-        background-color: #f8fafc;
-        color: var(--brand-slate);
+        background: radial-gradient(circle at top, #34115f 0%, #1f0a3b 45%, #130622 100%);
+        color: #ffffff;
         margin: 0;
         -webkit-font-smoothing: antialiased;
         overflow-x: hidden;
@@ -47,22 +50,22 @@
         position: fixed;
         inset: 0;
         z-index: -1;
-        background: #f8fafc;
+        background: radial-gradient(circle at top, #34115f 0%, #1f0a3b 45%, #130622 100%);
         overflow: hidden;
       }
 
       .blob {
         position: absolute;
-        width: 800px;
-        height: 800px;
-        background: radial-gradient(circle, rgba(15, 23, 42, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+        width: 700px;
+        height: 700px;
+        background: radial-gradient(circle, rgba(246, 182, 64, 0.2) 0%, rgba(19, 6, 34, 0) 70%);
         border-radius: 50%;
-        filter: blur(100px);
+        filter: blur(120px);
         animation: float 25s infinite alternate ease-in-out;
       }
 
-      .blob-1 { top: -20%; left: -10%; background: radial-gradient(circle, rgba(148, 163, 184, 0.12) 0%, rgba(255, 255, 255, 0) 70%); }
-      .blob-2 { bottom: -10%; right: -20%; animation-duration: 30s; animation-delay: -5s; background: radial-gradient(circle, rgba(15, 23, 42, 0.08) 0%, rgba(255, 255, 255, 0) 70%); }
+      .blob-1 { top: -30%; left: -10%; background: radial-gradient(circle, rgba(255, 197, 96, 0.2) 0%, rgba(19, 6, 34, 0) 70%); }
+      .blob-2 { bottom: -20%; right: -15%; animation-duration: 30s; animation-delay: -5s; background: radial-gradient(circle, rgba(124, 77, 255, 0.18) 0%, rgba(19, 6, 34, 0) 70%); }
 
       @keyframes float {
         0% { transform: translate(0, 0) scale(1); }
@@ -102,10 +105,16 @@
         position: fixed;
         inset: 0;
         z-index: -1;
-        background-image: radial-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px);
-        background-size: 50px 50px;
+        background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size: 60px 60px;
         mask-image: radial-gradient(ellipse at center, black, transparent 80%);
       }
+
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-rise { animation: rise 0.6s ease-out; }
     </style>
     <script type="importmap">
 {
